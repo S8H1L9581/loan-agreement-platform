@@ -1,0 +1,94 @@
+{
+  "guidelines": [
+    {
+      "id": "FPC-001",
+      "title": "Fair Practices Code - Loan Application & Processing",
+      "source": "RBI Master Circular on Fair Practices Code for Lenders",
+      "circular_ref": "RBI/2015-16/16 DNBR (PD) CC.No.054/03.10.119/2015-16",
+      "year": 2015,
+      "content": "All lenders must provide a written loan agreement including all terms and conditions including annualised rate of interest with EMI breakup. The loan agreement must clearly state all fees and charges upfront.",
+      "keywords": ["loan agreement", "annualised rate", "EMI", "fees", "charges", "transparency"]
+    },
+    {
+      "id": "DLG-001",
+      "title": "Digital Lending Guidelines 2022 - Transparency",
+      "source": "RBI Guidelines on Digital Lending",
+      "circular_ref": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "year": 2022,
+      "content": "Digital lenders must provide a Key Fact Statement (KFS) before loan disbursement including APR, processing fee, penal charges, and cooling off period of 3 days. No automatic increase of credit limit without explicit consent.",
+      "keywords": ["KFS", "APR", "cooling off", "digital lending", "consent", "credit limit"]
+    },
+    {
+      "id": "DLG-002",
+      "title": "Digital Lending - Prohibited Charges",
+      "source": "RBI Guidelines on Digital Lending 2022",
+      "circular_ref": "RBI/2022-23/111",
+      "year": 2022,
+      "content": "Lenders are prohibited from charging fees not mentioned in the loan agreement or KFS. Pass-through charges must be disclosed. No hidden service charges or upfront deductions without borrower knowledge.",
+      "keywords": ["hidden charges", "pass-through", "prohibited fees", "KFS disclosure"]
+    },
+    {
+      "id": "PCR-001",
+      "title": "Penal Charges Regulation 2023",
+      "source": "RBI Circular on Penal Charges in Loan Accounts",
+      "circular_ref": "RBI/2023-24/53 DoR.MCS.REC.28/01.01.001/2023-24",
+      "year": 2023,
+      "content": "Penal charges shall not be levied in the form of penal interest added to the principal outstanding. Penal charges must be reasonable and not discriminatory. Lenders must not compound penal charges. The penal charge must be disclosed in the KFS and loan agreement.",
+      "keywords": ["penal charges", "penal interest", "compounding", "discriminatory", "KFS"]
+    },
+    {
+      "id": "PCR-002",
+      "title": "Penal Charges - Compounding Prohibition",
+      "source": "RBI Circular 2023-24/53",
+      "circular_ref": "RBI/2023-24/53",
+      "year": 2023,
+      "content": "No further interest shall be levied on penal charges. Penal charges cannot be capitalised into principal. This applies to all regulated entities including banks, NBFCs, and digital lenders.",
+      "keywords": ["compounding", "capitalization", "penal interest", "NBFC", "banks"]
+    },
+    {
+      "id": "FPC-002",
+      "title": "Recovery Agent Guidelines",
+      "source": "RBI Guidelines on Recovery Agents",
+      "circular_ref": "RBI/2008-09/135 DBOD.No.Leg.BC.28/09.07.005/2008-09",
+      "year": 2008,
+      "content": "Recovery agents must not resort to intimidation or harassment. Calls should only be made between 7AM-7PM. Agents must not make false or misleading representations. Borrowers must be treated with dignity.",
+      "keywords": ["recovery agent", "harassment", "intimidation", "dignity", "calls"]
+    },
+    {
+      "id": "OMB-001",
+      "title": "RBI Integrated Ombudsman Scheme 2021",
+      "source": "RBI Integrated Ombudsman Scheme",
+      "circular_ref": "RBI/2021-22/117",
+      "year": 2021,
+      "content": "Borrowers can file complaints with RBI Integrated Ombudsman if bank/NBFC does not resolve within 30 days. Ombudsman can award compensation up to Rs 20 lakh for deficiency in service. Complaints can be filed at https://cms.rbi.org.in",
+      "keywords": ["ombudsman", "complaint", "compensation", "30 days", "deficiency"]
+    },
+    {
+      "id": "INT-001",
+      "title": "Interest Rate Transparency",
+      "source": "RBI Circular on Interest Rate Policy",
+      "circular_ref": "RBI/2010-11/232",
+      "year": 2010,
+      "content": "All interest rates must be disclosed as annualised rates. Floating rate changes must be communicated 3 months in advance. Any change in spread over benchmark rate requires borrower notification. Banks cannot charge interest at rates higher than sanctioned rate.",
+      "keywords": ["interest rate", "annualised", "floating rate", "spread", "benchmark", "notification"]
+    },
+    {
+      "id": "GST-001",
+      "title": "GST on Financial Services",
+      "source": "GST Council Notification",
+      "circular_ref": "Notification 12/2017 Central Tax Rate",
+      "year": 2017,
+      "content": "GST at 18% is applicable on processing fees, documentation charges, and other fee-based services. GST is NOT applicable on interest component. Lenders misapplying GST on interest portion violate GST regulations.",
+      "keywords": ["GST", "18%", "processing fee", "interest", "misapplication"]
+    },
+    {
+      "id": "KFS-001",
+      "title": "Key Fact Statement Mandate",
+      "source": "RBI Master Direction on KFS",
+      "circular_ref": "RBI/2024-25/45 DoR.MCS.REC.22/01.01.001/2024-25",
+      "year": 2024,
+      "content": "KFS is mandatory for all retail and MSME loans. KFS must include: APR, EMI schedule, all charges, cooling-off period (3 days for digital loans), prepayment terms, and grievance redressal mechanism. Lender must provide KFS before loan sanction.",
+      "keywords": ["KFS", "mandatory", "retail", "MSME", "APR", "cooling off", "prepayment", "grievance"]
+    }
+  ]
+}
